@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Harsh Anil Jadhav | Cybersecurity Portfolio</title>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <canvas id="particles-bg"></canvas>
+    
+    <header>
+        <a href="#home" class="logo magnetic">Portfolio</a>
+        
+        <nav>
+            <a href="#home" class="active magnetic">Home</a>
+            <a href="#about" class="magnetic">About</a>
+            <a href="#skills" class="magnetic">Skills</a>
+            <a href="#projects" class="magnetic">Projects</a>
+            <a href="#certifications" class="magnetic">Certificates</a>
+            <a href="#achievements" class="magnetic">CTF</a>
+            <a href="#contact" class="magnetic">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-img magnetic">
+            <img src="main.jpg" alt="Profile Image">
+        </div>
+        <div class="home-content z-depth parallax-content">
+            <h1 class="magnetic">Hi, It's <span>Harsh Jadhav</span></h1>
+            <h3 class="typing-text magnetic">I'm a <span></span></h3>
+            <p>Security-focused developer exploring ethical hacking, VAPT, and real-world attack-defense techniques. Active CTF player building real security tools.</p>
+            <div class="social-icons">
+                <a href="https://github.com/frharsh" target="_blank" class="magnetic"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/harsh-jadhav-335795319" target="_blank" class="magnetic"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="magnetic"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" class="magnetic"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="magnetic"><i class="fa-brands fa-discord"></i></a>
+            </div>
+            <a href="#contact" class="btn magnetic hover-glow">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about parallax-section">
+        <h2 class="heading magnetic">About <span>Me</span></h2>
+        <div class="about-content z-depth parallax-content">
+            <p>Motivated cybersecurity student pursuing a BSc in Cyber And Digital Science with practical exposure to ethical hacking, vulnerability assessment, network analysis, and digital forensics. Active CTF Player, Familiar with OSINT, security tools, and basic SOC and log analysis concepts. Seeking opportunities to apply and grow practical security skills.</p>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills parallax-section">
+        <h2 class="heading magnetic">My <span>Skills</span></h2>
+        <div class="skills-container parallax-content">
+            <div class="skill-box hover-glow magnetic-card">Nmap</div>
+            <div class="skill-box hover-glow magnetic-card">Burp Suite</div>
+            <div class="skill-box hover-glow magnetic-card">Metasploit</div>
+            <div class="skill-box hover-glow magnetic-card">Wireshark</div>
+            <div class="skill-box hover-glow magnetic-card">Hydra</div>
+            <div class="skill-box hover-glow magnetic-card">John the Ripper</div>
+            <div class="skill-box hover-glow magnetic-card">Gobuster</div>
+            <div class="skill-box hover-glow magnetic-card">Sublist3r</div>
+            <div class="skill-box hover-glow magnetic-card">Python</div>
+            <div class="skill-box hover-glow magnetic-card">Kali Linux</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects parallax-section">
+        <h2 class="heading magnetic">My <span>Projects</span></h2>
+        <div class="projects-container parallax-content">
+            <div class="project-box hover-glow magnetic-card">
+                <i class="fa-solid fa-robot"></i>
+                <h3>Telegram Malicious Link Scanner Bot</h3>
+                <p>A bot designed to instantly scan and verify suspicious links shared within Telegram chats to protect users from phishing or malware.</p>
+            </div>
+            <div class="project-box hover-glow magnetic-card">
+                <i class="fa-solid fa-money-bill-trend-up"></i>
+                <h3>SEBI Safe Space</h3>
+                <p>A comprehensive fraud detection system built to identify and prevent financial anomalies within trading environments.</p>
+            </div>
+            <div class="project-box hover-glow magnetic-card">
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                <h3>Mini Forensic Toolkit</h3>
+                <p>A compact toolkit script designed to automate and assist with initial digital forensic data gathering and log parsing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="certifications" class="certifications parallax-section">
+        <h2 class="heading magnetic">My <span>Certifications</span></h2>
+        <div class="cert-container parallax-content">
+            <div class="cert-box cert-image-card hover-glow magnetic-card">
+                <img src="crpo-cert.png" alt="CRPO Certificate" class="cert-image">
+            </div>
+            <div class="cert-box cert-image-card hover-glow magnetic-card">
+                <img src="thm-aoc-cert.png" alt="TryHackMe Advent of Cyber Certificate" class="cert-image">
+            </div>
+            <div class="cert-box cert-image-card hover-glow magnetic-card">
+                <img src="agentic-ai-cert.png" alt="Google Cloud Agentic AI Certificate" class="cert-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="achievements parallax-section">
+        <h2 class="heading magnetic">CTF & <span>Achievements</span></h2>
+        <div class="cert-container parallax-content">
+            <div class="cert-box hover-glow magnetic-card ctf-box">
+                <i class="fa-solid fa-flag"></i>
+                <h3>CREST CTF 2026</h3>
+                <div class="ctf-img-wrapper">
+                    <img src="crest-ctf.jpg" alt="CREST CTF 2026 Certificate">
+                </div>
+            </div>
+            <div class="cert-box hover-glow magnetic-card ctf-box">
+                <i class="fa-solid fa-flag"></i>
+                <h3>Hierro CTF Hackathon</h3>
+                <div class="ctf-img-wrapper">
+                    <img src="hierro-ctf.png" alt="Hierro CTF Hackathon Certificate">
+                </div>
+            </div>
+            <div class="cert-box hover-glow magnetic-card ctf-box">
+                <i class="fa-solid fa-trophy"></i>
+                <h3>AmbujaTech HackaFlag CTF</h3>
+                <div class="ctf-img-wrapper">
+                    <img src="hackaflag-ctf.png" alt="AmbujaTech HackaFlag CTF Certificate">
+                </div>
+            </div>
+            <div class="cert-box hover-glow magnetic-card ctf-box">
+                <i class="fa-solid fa-certificate"></i>
+                <h3>DYP DPU Code of Lies</h3>
+                <div class="ctf-img-wrapper">
+                    <img src="dyp-dpu.png" alt="DYP DPU Code of Lies Participation Certificate">
+                </div>
+            </div>
+            <div class="cert-box hover-glow magnetic-card ctf-box">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>ShadowFox Internship</h3>
+                <div class="ctf-img-wrapper">
+                    <img src="shadowfox.png" alt="ShadowFox Cybersecurity Internship Certificate">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact parallax-section">
+        <h2 class="heading magnetic">Contact <span>Me</span></h2>
+        <form action="#" class="parallax-content hover-glow">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name" class="hover-glow">
+                <input type="email" placeholder="Email Address" class="hover-glow">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number" class="hover-glow">
+                <input type="text" placeholder="Email Subject" class="hover-glow">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message" class="hover-glow"></textarea>
+            <input type="submit" value="Send Message" class="btn magnetic hover-glow">
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 by Harsh Anil Jadhav | All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
